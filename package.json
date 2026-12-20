@@ -1,0 +1,13 @@
+{
+  "name": "branch-clean",
+  "version": "1.0.0",
+  "description": "List (and optionally delete) merged git branches.",
+  "type": "module",
+  "bin": { "branch-clean": "./bin/branch-clean.js" },
+  "main": "./src/index.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["git","branches","cli"],
+  "author": "23wl",
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
